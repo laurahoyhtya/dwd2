@@ -1,0 +1,10 @@
+services:
+  backend:
+    image: laurahoyhtya/example-backend
+    ports:
+      - "8080:8080"
+
+  frontend:
+    image: laurahoyhtya/example-frontend
+    ports:
+      - "5001:5001"
